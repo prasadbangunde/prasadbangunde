@@ -60,21 +60,7 @@ AI-powered personal finance dashboard featuring:
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=prasadbangunde&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadbangunde&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=prasadbangunde&theme=tokyonight" />
-</p>
-
----
 
 ## 📫 Connect With Me
 
